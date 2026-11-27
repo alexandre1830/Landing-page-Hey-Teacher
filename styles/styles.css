@@ -1276,8 +1276,28 @@ body.nav-open .nav-overlay {
   line-height: 1.45;
   letter-spacing: -.01em;
   color: var(--navy);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+  overflow: hidden;
 }
 .gr-text::before { content: "\201C"; color: var(--red); font-size: 1.8em; line-height: 0; vertical-align: -.3em; margin-right: 4px; }
+.gr-card.is-open .gr-text { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
+/* Com um depoimento aberto, só ele cresce; os outros mantêm a altura de antes (--gr-h, do main.js) */
+.gr-track.has-open { align-items: flex-start; }
+.gr-track.has-open .gr-card { min-height: var(--gr-h); }
+.gr-more {
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 0;
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gr-more:hover { color: var(--red-dark); }
 
 /* Centralizados e estreitos: a seta da direita não fica sob o botão flutuante do WhatsApp */
 .gr-controls { display: flex; align-items: center; gap: 18px; max-width: 460px; margin: 10px auto 0; }
