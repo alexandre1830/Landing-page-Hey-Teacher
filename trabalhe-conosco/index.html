@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXD2KCQXS0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JXD2KCQXS0');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trabalhe conosco | Hey, Teacher!™ · Seja professor de inglês</title>
+<meta name="description" content="Dá aulas de inglês e quer fazer parte da Hey, Teacher!™? Envie sua candidatura e conte sobre sua experiência. Aulas particulares online, com metodologia própria e foco em conversação.">
+<link rel="canonical" href="https://heyteacher.com.br/trabalhe-conosco/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trabalhe conosco | Hey, Teacher!™">
+<meta property="og:description" content="Seja professor de inglês na Hey, Teacher!™. Envie sua candidatura.">
+<meta property="og:url" content="https://heyteacher.com.br/trabalhe-conosco/">
+<meta property="og:image" content="https://heyteacher.com.br/images/favicon-512.png">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/tokens.css">
+<link rel="stylesheet" href="/styles/styles.css">
+</head>
+<body class="page-no-float">
+
+<div data-include="nav"></div>
+
+<!-- ===== FORMULÁRIO DE CANDIDATURA (professores) =====
+     Link para esta página só no rodapé (partials/footer.html), não no menu. -->
+<section class="agendar-form-section" id="candidatura">
+  <div class="wrap">
+
+    <div class="agendar-head reveal">
+      <h1>Seja professor na Hey, Teacher!™</h1>
+      <p>Procuro professores de inglês que gostem de fazer o aluno falar desde a primeira aula. Conte sobre você e sua experiência: leio cada candidatura e, se houver uma vaga com o seu perfil, entro em contato e peço seu currículo.</p>
+    </div>
+
+    <div class="agendar-layout">
+
+    <figure class="problem-visual agendar-visual reveal">
+      <img src="/images/conversation-class.jpg" alt="Aula de conversação em inglês online" loading="lazy">
+    </figure>
+
+    <div class="form-card reveal" style="transition-delay:.1s">
+
+      <form id="trabalhe-form" class="agendar-form" novalidate>
+
+        <!-- Nome -->
+        <div class="form-field">
+          <label for="t-nome">Nome completo <span class="req">*</span></label>
+          <input id="t-nome" name="nome" type="text" required autocomplete="name" placeholder="Seu nome e sobrenome">
+          <small class="field-error" data-error-for="nome" hidden></small>
+        </div>
+
+        <!-- E-mail + WhatsApp -->
+        <div class="field-row">
+          <div class="form-field">
+            <label for="t-email">E-mail <span class="req">*</span></label>
+            <input id="t-email" name="email" type="email" required autocomplete="email" placeholder="seu@email.com">
+            <small class="field-error" data-error-for="email" hidden></small>
+          </div>
+          <div class="form-field">
+            <label for="t-whatsapp">WhatsApp <span class="req">*</span></label>
+            <input id="t-whatsapp" name="whatsapp" type="tel" required autocomplete="tel" placeholder="+55 34 99999-9999" inputmode="tel" maxlength="24">
+            <small class="field-error" data-error-for="whatsapp" hidden></small>
+          </div>
+        </div>
+
+        <!-- Cidade + LinkedIn -->
+        <div class="field-row">
+          <div class="form-field">
+            <label for="t-cidade">Cidade / estado <span class="opt">(opcional)</span></label>
+            <input id="t-cidade" name="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: Uberlândia, MG">
+          </div>
+          <div class="form-field">
+            <label for="t-linkedin">LinkedIn <span class="opt">(opcional)</span></label>
+            <input id="t-linkedin" name="linkedin" type="url" inputmode="url" placeholder="linkedin.com/in/seu-perfil">
+          </div>
+        </div>
+
+        <!-- Nível + Experiência -->
+        <div class="field-row">
+          <div class="form-field">
+            <label for="t-nivel">Seu nível de inglês <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="t-nivel" name="nivel_ingles" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="B2">B2 (intermediário superior)</option>
+                <option value="C1">C1 (avançado)</option>
+                <option value="C2">C2 (proficiente)</option>
+                <option value="Nativo">Nativo</option>
+              </select>
+            </div>
+            <small class="field-error" data-error-for="nivel_ingles" hidden></small>
+          </div>
+          <div class="form-field">
+            <label for="t-experiencia">Experiência dando aulas <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="t-experiencia" name="experiencia" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="Ainda não dei aulas">Ainda não dei aulas</option>
+                <option value="Menos de 1 ano">Menos de 1 ano</option>
+                <option value="1 a 3 anos">1 a 3 anos</option>
+                <option value="3 a 5 anos">3 a 5 anos</option>
+                <option value="Mais de 5 anos">Mais de 5 anos</option>
+              </select>
+            </div>
+            <small class="field-error" data-error-for="experiencia" hidden></small>
+          </div>
+        </div>
+
+        <!-- Certificações -->
+        <div class="form-field">
+          <label for="t-certificacoes">Certificações e formação <span class="opt">(opcional)</span></label>
+          <input id="t-certificacoes" name="certificacoes" type="text" placeholder="Ex.: Letras, CELTA, TESOL, Cambridge C1, TOEFL...">
+        </div>
+
+        <!-- Disponibilidade -->
+        <div class="form-field">
+          <label for="t-disponibilidade">Disponibilidade por semana <span class="opt">(opcional)</span></label>
+          <div class="select-wrap">
+            <select id="t-disponibilidade" name="disponibilidade">
+              <option value="" disabled selected>Selecione</option>
+              <option value="Até 10 horas">Até 10 horas</option>
+              <option value="10 a 20 horas">10 a 20 horas</option>
+              <option value="Mais de 20 horas">Mais de 20 horas</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Descrição -->
+        <div class="form-field">
+          <label for="t-descricao">Conte um pouco sobre você e como você ensina <span class="req">*</span></label>
+          <textarea id="t-descricao" name="descricao" rows="5" maxlength="1500" placeholder="Sua trajetória com o inglês, com que tipo de aluno você mais gosta de trabalhar e como costuma conduzir uma aula..."></textarea>
+          <small class="char-counter" aria-hidden="true"><span data-char-count>0</span>/1500</small>
+          <small class="field-error" data-error-for="descricao" hidden></small>
+        </div>
+
+        <!-- LGPD -->
+        <div class="consent-group">
+          <label class="consent">
+            <input type="checkbox" name="consent_lgpd" value="sim" required>
+            <span class="consent-text">
+              Li e aceito a <a href="/politica-de-privacidade/" target="_blank" rel="noopener">política de privacidade</a> e autorizo o uso dos meus dados neste processo seletivo.
+            </span>
+          </label>
+          <small class="field-error" data-error-for="consent_lgpd" hidden></small>
+        </div>
+
+        <!-- Hidden: honeypot -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+
+        <button type="submit" class="btn btn-primary form-submit-btn">
+          <span class="form-submit-label">Enviar candidatura</span>
+          <span class="form-submit-spinner" aria-hidden="true"></span>
+        </button>
+
+        <div class="form-status form-status-error" role="alert" hidden>
+          Não consegui enviar agora. Tente de novo em instantes ou escreva para <a href="mailto:contato@heyteacher.com.br?subject=Candidatura%20de%20professor">contato@heyteacher.com.br</a>.
+        </div>
+
+      </form>
+
+      <!-- Estado de sucesso -->
+      <div class="form-success" hidden>
+        <h2>Candidatura recebida. <em>Obrigado!</em></h2>
+        <p>Vou ler sua candidatura com atenção. Se o seu perfil combinar com uma vaga aberta, entro em contato pelo e-mail ou WhatsApp que você informou.</p>
+        <div class="form-success-cta">
+          <a href="/metodologia/" class="btn btn-ghost">Conhecer a metodologia →</a>
+        </div>
+      </div>
+
+    </div>
+
+    </div>
+  </div>
+</section>
+
+<div data-include="footer"></div>
+
+<script src="/scripts/includes.js" defer></script>
+<script src="/scripts/main.js" defer></script>
+<script src="/scripts/trabalhe.js?v=20261127-1" defer></script>
+</body>
+</html>

@@ -1888,6 +1888,7 @@ footer { background: var(--navy-deep); color: rgba(var(--white-rgb), .6); paddin
 .agendar-form input[type="text"],
 .agendar-form input[type="tel"],
 .agendar-form input[type="email"],
+.agendar-form input[type="url"],
 .agendar-form textarea {
   font-family: var(--font-sans);
   font-size: .95rem;
