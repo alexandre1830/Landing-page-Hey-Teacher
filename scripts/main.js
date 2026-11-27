@@ -217,30 +217,9 @@ const initReviewsCarousel = () => {
     bar.style.transform = `translateX(${offset}%)`;
   };
 
-  // "Ler mais" só aparece nos depoimentos cortados pelo line-clamp (folga de meia linha:
-  // as aspas decorativas do ::before passam um pouco da caixa mesmo em textos curtos)
-  const fitMore = () => {
-    track.querySelectorAll('.gr-card:not(.is-open)').forEach((card) => {
-      const text = card.querySelector('.gr-text');
-      const slack = parseFloat(getComputedStyle(text).lineHeight) / 2 || 8;
-      card.querySelector('.gr-more').hidden = text.scrollHeight - text.clientHeight < slack;
-    });
-  };
-  track.addEventListener('click', (e) => {
-    const btn = e.target.closest('.gr-more');
-    if (!btn) return;
-    const card = btn.closest('.gr-card');
-    if (!track.classList.contains('has-open')) track.style.setProperty('--gr-h', `${card.offsetHeight}px`);
-    const open = card.classList.toggle('is-open');
-    track.classList.toggle('has-open', !!track.querySelector('.gr-card.is-open'));
-    btn.textContent = open ? 'Ler menos' : 'Ler mais';
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-
   track.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', () => { fitMore(); update(); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitMore(); update(); });
-  fitMore();
+  window.addEventListener('resize', update);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
   update();
 };
 initReviewsCarousel();
