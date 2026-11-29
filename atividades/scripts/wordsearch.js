@@ -689,5 +689,6 @@ startPuzzleActivity(ACTIVITIES.wordsearch, {
   buildModel: buildWordSearch,
   preview: wordSearchPreview,
   meta: wordSearchMeta,
-  renderPuzzle: renderWordSearch
+  renderPuzzle: renderWordSearch,
+  photos: 'wordsearch'
 });

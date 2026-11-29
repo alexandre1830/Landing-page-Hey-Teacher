@@ -1811,5 +1811,6 @@ startPuzzleActivity(ACTIVITIES.quiz, {
   preview: quizPreview,
   meta: quizMeta,
   statusText: quizStatus,
-  renderPuzzle: renderQuiz
+  renderPuzzle: renderQuiz,
+  photos: 'quiz'
 });

@@ -634,5 +634,6 @@ startPuzzleActivity(ACTIVITIES.sentences, {
   preview: sentencesPreview,
   meta: sentencesMeta,
   statusText: sentencesStatus,
-  renderPuzzle: renderSentences
+  renderPuzzle: renderSentences,
+  photos: 'sentences'
 });

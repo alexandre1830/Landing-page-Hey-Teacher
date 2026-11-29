@@ -530,5 +530,6 @@ startPuzzleActivity(ACTIVITIES.hangman, {
   buildModel: buildHangman,
   preview: hangmanPreview,
   meta: hangmanMeta,
-  renderPuzzle: renderHangman
+  renderPuzzle: renderHangman,
+  photos: 'hangman'
 });

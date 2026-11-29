@@ -64,7 +64,20 @@ function wordStatus(model, saved) {
   return { cls: '', text: 'Not started' };
 }
 
-function renderThemeSelect({ activity, level, levelData, store, buildModel, preview, meta, statusText = wordStatus }) {
+// Theme card photo: images/<folder>/<puzzle id>.jpg (sources in images/<folder>/SOURCES.txt).
+// The drawn preview stays in the card, hidden, and shows again when the photo is missing.
+function puzzlePhoto(folder, id) {
+  return `<img class="pz-photo" src="${ACTIVITIES_ROOT}/images/${folder}/${encodeURIComponent(id)}.jpg?v=${ASSETS_VERSION}" alt="" loading="lazy" decoding="async">`;
+}
+
+document.addEventListener('error', (event) => {
+  const img = event.target;
+  if (!img || !img.classList || !img.classList.contains('pz-photo')) return;
+  if (img.parentElement) img.parentElement.classList.remove('has-photo');
+  img.remove();
+}, true);
+
+function renderThemeSelect({ activity, level, levelData, store, buildModel, preview, meta, statusText = wordStatus, photos = '' }) {
   const grid     = document.getElementById('pz-themes-grid');
   const resetBtn = document.getElementById('reset-btn');
 
@@ -96,7 +109,7 @@ function renderThemeSelect({ activity, level, levelData, store, buildModel, prev
           <span class="ptc-index">${String(i + 1).padStart(2, '0')}</span>
           <span class="ptc-status ${status.cls}">${status.text}</span>
         </div>
-        <div class="ptc-preview">${preview(model, saved)}</div>
+        <div class="ptc-preview${photos ? ' has-photo' : ''}">${photos ? puzzlePhoto(photos, puzzle.id) : ''}${preview(model, saved)}</div>
         <div class="ptc-title">${escapeHTML(puzzle.theme)}</div>
         <div class="ptc-desc">${escapeHTML(puzzle.description || '')}</div>
         <div class="ptc-meta">${meta(model, levelData)}</div>
@@ -203,7 +216,7 @@ function addLessonInvite(card, activity, level) {
 
 // Loads the activity data, fills the header and shows either the theme
 // selection (?level=) or a puzzle (?level=&puzzle=).
-async function startPuzzleActivity(activity, { store, buildModel, preview, meta, statusText, renderPuzzle }) {
+async function startPuzzleActivity(activity, { store, buildModel, preview, meta, statusText, renderPuzzle, photos }) {
   const data = await loadJSON(activity.dataUrl);
 
   const rawLevel = getParam('level') ?? '';
@@ -219,7 +232,7 @@ async function startPuzzleActivity(activity, { store, buildModel, preview, meta,
 
   if (puzzleIndex < 0) {
     document.title = pageTitle(activity.title, level, levelData.name);
-    renderThemeSelect({ activity, level, levelData, store, buildModel, preview, meta, statusText });
+    renderThemeSelect({ activity, level, levelData, store, buildModel, preview, meta, statusText, photos });
     return;
   }
 

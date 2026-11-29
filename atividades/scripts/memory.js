@@ -532,5 +532,6 @@ startPuzzleActivity(ACTIVITIES.memory, {
   preview: memoryPreview,
   meta: memoryMeta,
   statusText: memoryStatus,
-  renderPuzzle: renderMemory
+  renderPuzzle: renderMemory,
+  photos: 'memory'
 });

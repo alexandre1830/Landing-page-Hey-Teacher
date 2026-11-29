@@ -1,0 +1,41 @@
+Photos for the Come-Palavras theme cards, one per puzzle id.
+Source: Unsplash (https://unsplash.com), Unsplash License: free to use, commercial use allowed, no attribution required.
+Downloaded 2026-11-28, cropped by the Unsplash CDN to 800x500 (fit=crop, q=68, jpg).
+Format: <puzzle id>=<Unsplash image id>  ->  https://images.unsplash.com/photo-<image id>
+
+A1-everyday-verbs=1487956382158-bb926046304a
+A1-be-have=1685580388390-576100ae9ce3
+A1-house=1636301587190-88cbb412fea0
+A1-food=1513104890138-7c749659a591
+A1-simple-present=1789845278187-8894ac65b364
+A1-time=1541480601022-2308c0f02487
+A2-irregular-past=1528569937393-ee892b976859
+A2-travel=1522199710521-72d69614c702
+A2-shopping=1558769132-cb1aea458c5e
+A2-comparatives=1456930266018-fda42f7404a7
+A2-future=1494783367193-149034c05e8f
+A2-prepositions=1585583323619-327e6177d23b
+B1-present-perfect=1623613580727-20851d721582
+B1-work-money=1726137569911-bc03e55fd87f
+B1-phrasal-verbs=1585963373105-404b0a93c946
+B1-health=1658431618511-adeba775bd66
+B1-conditionals=1667592112737-4a4bce97b853
+B1-word-building=1581544291234-31340be4b1b8
+B2-collocations=1686828751885-040f0a0fb77a
+B2-deduction=1768839721041-437940836abb
+B2-environment-tech=1477959858617-67f85cf4f1df
+B2-reported-speech=1505535162959-9bbcb4ab22d6
+B2-confusing-pairs=1506636366880-b083d2cb2f34
+B2-linking-words=1610223755176-f8c8c92e4ad8
+C1-idioms=1706202388269-72182bacf7bd
+C1-collocations=1758519288905-38b7b00c1023
+C1-inversion=1504240906667-b55084de1875
+C1-prepositions=1608237963573-ba0790bc6404
+C1-adjectives=1422466654108-5e533f591881
+C1-academic=1594122230689-45899d9e6f69
+C2-synonyms=1669999666300-532838c49a6a
+C2-idiomatic=1698337677835-75da8716564b
+C2-register=1536392706976-e486e2ba97af
+C2-structures=1502101872923-d48509bff386
+C2-phrasal-verbs=1667781838690-5f32ea0ccea6
+C2-discourse=1515187029135-18ee286d815b

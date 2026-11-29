@@ -699,5 +699,6 @@ startPuzzleActivity(ACTIVITIES.crosswords, {
   buildModel: buildCrossword,
   preview: crosswordPreview,
   meta: crosswordMeta,
-  renderPuzzle: renderCrossword
+  renderPuzzle: renderCrossword,
+  photos: 'crosswords'
 });

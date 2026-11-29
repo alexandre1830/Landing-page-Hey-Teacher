@@ -1,0 +1,41 @@
+Photos for the Jogo da Forca theme cards, one per puzzle id.
+Source: Unsplash (https://unsplash.com), Unsplash License: free to use, commercial use allowed, no attribution required.
+Downloaded 2026-11-28, cropped by the Unsplash CDN to 800x500 (fit=crop, q=68, jpg).
+Format: <puzzle id>=<Unsplash image id>  ->  https://images.unsplash.com/photo-<image id>
+
+C2-diplomacy=1571624436279-b272aff752b5
+A1-breakfast=1528207776546-365bb710ee93
+A1-music=1510915361894-db8b60106cb1
+A1-transport=1588777930357-fb171e43f7ae
+A1-nature=1488330890490-c291ecf62571
+A1-feelings=1489710437720-ebb67ec84dd2
+A1-objects=1493723843671-1d655e66ac1c
+A2-restaurant=1710082936223-9f60e6842a3e
+A2-weather=1500740516770-92bd004b996e
+A2-accessories=1756725519484-f5aff6ca6bc7
+A2-gadgets=1505740420928-5e560c06d30e
+A2-goingout=1459749411175-04bf5292ceea
+A2-wildlife=1557050543-4d5f4e07ef46
+B1-money=1601597111158-2fceff292cdc
+B1-phrasal=1592890288564-76628a30a657
+B1-disasters=1619266465172-02a857c3556d
+B1-road=1469854523086-cc02fe5d8800
+B1-space=1581822261290-991b38693d1b
+B1-arts=1514306191717-452ec28c7814
+B2-idioms=1582716401301-b2407dc7563d
+B2-travel=1542296332-2e4473faf563
+B2-society=1557660559-42497f78035b
+B2-fitness=1517836357463-d25dfeac3438
+B2-marketing=1533069027836-fa937181a8ce
+B2-speaking=1774132120098-7951e4cb58c7
+C1-workidioms=1568992687947-868a62a9f521
+C1-green=1593941707874-ef25b8b4a92b
+C1-language=1583361704493-d4d4d1b1d70a
+C1-techsociety=1531268987752-b48c6b456bb8
+C1-economy=1711637397406-0c5fe8165dc6
+C1-personality=1506880018603-83d5b814b5a6
+C2-idioms=1550399105-c4db5fb85c18
+C2-borrowed=1585944285854-d06c019aaca3
+C2-literary=1457369804613-52c61a468e7d
+C2-adjectives=1486707471592-8e7eb7e36f78
+C2-belief=1476900164809-ff19b8ae5968

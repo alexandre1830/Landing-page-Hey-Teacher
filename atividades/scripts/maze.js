@@ -931,5 +931,6 @@ startPuzzleActivity(ACTIVITIES.maze, {
   preview: mazePreview,
   meta: mazeMeta,
   statusText: mazeStatus,
-  renderPuzzle: renderMaze
+  renderPuzzle: renderMaze,
+  photos: 'maze'
 });

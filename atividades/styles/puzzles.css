@@ -155,6 +155,25 @@
   height: 100%;
 }
 
+/* Theme card photo (images/<activity>/<puzzle id>.jpg); the drawn preview is the fallback */
+.ptc-preview.has-photo {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+}
+
+.ptc-preview.has-photo > :not(.pz-photo) { display: none; }
+
+.pz-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.pz-theme-card:hover .pz-photo { transform: scale(1.05); }
+
 .ptc-title {
   margin-top: 4px;
   padding: 0 4px;

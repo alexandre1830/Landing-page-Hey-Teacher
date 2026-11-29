@@ -1,0 +1,42 @@
+Photos for the Monte a Frase theme cards, one per puzzle id.
+Source: Unsplash (https://unsplash.com), Unsplash License: free to use, commercial use allowed, no attribution required.
+Downloaded 2026-11-28, cropped by the Unsplash CDN to 800x500 (fit=crop, q=68, jpg).
+Format: <puzzle id>=<Unsplash image id>  ->  https://images.unsplash.com/photo-<image id>
+
+A1-intro=1638262052640-82e94d64664a
+A1-routine=1609775436218-78e51e5e61dd
+A1-questions=1743834147172-37c12011b321
+A1-town=1568317711805-97917847953d
+A1-can=1599376871063-1b999e42afde
+A1-likes=1629385701021-fcd568a743e8
+A1-countries=1592487501226-7ed5e5dc80f2
+A2-weekend=1561049527-9743861dce35
+A2-future=1516738901171-8eb4fc13bd20
+A2-compare=1511125357779-27038c647d9d
+A2-now=1717647683147-3a7d390699be
+A2-rules=1663770259731-47e548fc5b7d
+A2-cafe=1778790624232-b10fec62de1b
+B1-experiences=1497531551184-06b252e1bee1
+B1-linking=1429041966141-44d228a42775
+B1-conditionals=1518688248740-7c31f1a945c4
+B1-passive=1541888946425-d81bb19240f5
+B1-habits=1523740856324-f2ce89135981
+B1-relative=1616113364365-b6013f3dad25
+B2-regrets=1638271676271-2dfa1ecf6071
+B2-reported=1585829365295-ab7cd400c167
+B2-indirect=1551590192-8070a16d9f67
+B2-deduction=1781665790125-81ffedbdbecc
+B2-verb-patterns=1535587566541-97121a128dc5
+B2-causative=1625047509248-ec889cbff17f
+C1-inversion=1517001657880-5608528ca7fb
+C1-cleft=1586769852836-bc069f19e1b6
+C1-conditionals=1429743305873-d4065c15f93e
+C1-participles=1592727995117-4cdc7ee6fcb4
+C1-formal=1634562876572-5abe57afcceb
+C1-linking=1699636351389-5ea4559d2e5b
+C2-inversion=1591552265137-99c59d9f4927
+C2-subjunctive=1549895058-36748fa6c6a7
+C2-fronting=1555001348-7f36bcdfca58
+C2-modals=1534330207526-8e81f10ec6fc
+C2-academic=1495465798138-718f86d1a4bc
+C2-idiomatic=1771404880077-960955a3fe55
