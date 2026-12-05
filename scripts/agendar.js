@@ -57,13 +57,6 @@
     });
     const refInput = form.querySelector('input[name="referrer"]');
     if (refInput) refInput.value = (document.referrer || '').slice(0, 300);
-
-    // Veio do convite de um jogo (utm_medium=jogo): já marca a origem
-    const mediumInput = form.querySelector('input[name="utm_medium"]');
-    const conheceuSelect = form.querySelector('#f-conheceu');
-    if (mediumInput && mediumInput.value === 'jogo' && conheceuSelect && !conheceuSelect.value) {
-      conheceuSelect.value = 'Jogos e atividades do site';
-    }
   } catch (_) { /* noop */ }
 
   // ===== Sanitização leve do telefone (aceita formato internacional) =====

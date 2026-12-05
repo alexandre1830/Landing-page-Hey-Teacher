@@ -11,13 +11,13 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alexandre Oliveira, professor da Hey Teacher | Hey, Teacher!™</title>
-<meta name="description" content="Conheça o professor Alexandre Oliveira, fundador da Hey, Teacher!™. Ensino desde 2021 e passagem por 4 instituições.">
+<title>Sobre nós | Hey, Teacher!™ · Escola de inglês online</title>
+<meta name="description" content="Conheça a Hey, Teacher!™: escola de aulas particulares de inglês online, com equipe de professores, método próprio e foco em conversação. Fundada pelo professor Alexandre Oliveira.">
 <link rel="canonical" href="https://heyteacher.com.br/sobre/">
 
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Alexandre Oliveira, professor da Hey Teacher | Hey, Teacher!™">
-<meta property="og:description" content="Imerso no idioma, focado em você. Conheça a trajetória e a filosofia de ensino do professor Alexandre.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sobre nós | Hey, Teacher!™">
+<meta property="og:description" content="Escola de inglês online com aulas particulares, equipe de professores e método próprio, adaptado ao objetivo de cada aluno.">
 <meta property="og:url" content="https://heyteacher.com.br/sobre/">
 <meta property="og:image" content="https://heyteacher.com.br/images/favicon-512.png">
 <meta property="og:locale" content="pt_BR">
@@ -34,18 +34,29 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://heyteacher.com.br/sobre/#alexandre",
-  "name": "Alexandre Oliveira",
-  "jobTitle": "Professor de inglês · Program Director",
-  "description": "Professor de inglês desde 2021, fundador da Hey, Teacher!™, escola de aulas particulares de inglês online. Passou por quatro escolas de idiomas antes de criar um método próprio, adaptado ao objetivo de cada aluno.",
-  "worksFor": { "@id": "https://heyteacher.com.br/#organization" },
-  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Brigham Young University (BYU)" },
-  "knowsLanguage": ["Portuguese", "English"],
-  "knowsAbout": ["Ensino de inglês", "Conversação em inglês", "Níveis CEFR"],
-  "image": "https://heyteacher.com.br/images/profile.jpg",
-  "url": "https://heyteacher.com.br/sobre/",
-  "sameAs": ["https://www.instagram.com/alexandre.heyteacher", "https://www.linkedin.com/in/alexandre-oliveira-souza-470878344"]
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "url": "https://heyteacher.com.br/sobre/",
+      "name": "Sobre a Hey, Teacher!™",
+      "inLanguage": "pt-BR",
+      "about": { "@id": "https://heyteacher.com.br/#organization" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://heyteacher.com.br/sobre/#alexandre",
+      "name": "Alexandre Oliveira",
+      "jobTitle": "Fundador e professor de inglês",
+      "description": "Professor de inglês desde 2021 e fundador da Hey, Teacher!™, escola de aulas particulares de inglês online. Passou por quatro escolas de idiomas antes de criar o método próprio da escola, adaptado ao objetivo de cada aluno.",
+      "worksFor": { "@id": "https://heyteacher.com.br/#organization" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Brigham Young University (BYU)" },
+      "knowsLanguage": ["Portuguese", "English"],
+      "knowsAbout": ["Ensino de inglês", "Conversação em inglês", "Níveis CEFR"],
+      "image": "https://heyteacher.com.br/images/profile.jpg",
+      "url": "https://heyteacher.com.br/sobre/#fundador",
+      "sameAs": ["https://www.instagram.com/alexandre.heyteacher", "https://www.linkedin.com/in/alexandre-oliveira-souza-470878344"]
+    }
+  ]
 }
 </script>
 </head>
@@ -53,74 +64,129 @@
 
 <div data-include="nav"></div>
 
-<!-- ===== TEACHER COM FOTO E TRAJETÓRIA ===== -->
-<section class="teacher teacher-light">
+<!-- ===== INTRODUÇÃO: A ESCOLA ===== -->
+<section class="method">
+  <div class="wrap">
+    <div class="method-intro">
+      <div class="method-intro-text reveal">
+        <h1>Sobre a Hey, Teacher!™</h1>
+        <p>Somos uma escola de inglês online com aulas particulares, ao vivo e feitas sob medida para cada aluno.</p>
+        <p>A Hey, Teacher!™ (ou simplesmente Hey Teacher) nasceu de uma inconformidade: a maioria das pessoas que tenta aprender inglês no Brasil fica presa em métodos genéricos, turmas lotadas e aulas que não respeitam o objetivo real de quem estuda.</p>
+        <p>Por isso fazemos diferente. Cada aluno tem um plano próprio, conduzido por um professor da nossa equipe, com conversação desde a primeira aula, material exclusivo e acompanhamento entre os encontros.</p>
+      </div>
+      <figure class="problem-visual reveal" style="transition-delay:.15s">
+        <img src="/images/happy-student.jpg" alt="Aluna sorrindo, confiante depois de aprender a falar inglês" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== O QUE NOS DEFINE ===== -->
+<section class="cert">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <h2>O que nos define</h2>
+      <p>Uma escola sem turmas cheias, sem promessas milagrosas e sem enrolação.</p>
+    </div>
+    <div class="method-grid stagger">
+      <div class="method-card">
+        <div class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>
+        </div>
+        <h3>Aulas sob medida</h3>
+        <p>Antes de ensinar qualquer coisa, entendemos o seu nível, o seu objetivo e o seu ritmo. Entrevista de emprego, viagem ou reunião com um time internacional: o caminho muda, e a aula também.</p>
+      </div>
+      <div class="method-card">
+        <div class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>Conversação real</h3>
+        <p>Você fala desde a primeira aula, com correção na hora e vocabulário que faz sentido para a sua rotina. Sem decoreba.</p>
+      </div>
+      <div class="method-card">
+        <div class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Uma equipe, um método</h3>
+        <p>Todos os nossos professores trabalham com o mesmo método e o mesmo padrão de qualidade, com níveis CEFR do A1 ao C2 como referência para medir a sua evolução.</p>
+      </div>
+      <div class="method-card">
+        <div class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+        </div>
+        <h3>Material e portal do aluno</h3>
+        <p>Material exclusivo, exercícios, jogos e atividades no portal do aluno, para continuar praticando entre as aulas.</p>
+      </div>
+      <div class="method-card">
+        <div class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </div>
+        <h3>Mentoria entre as aulas</h3>
+        <p>Dúvidas não esperam a próxima aula: você conta com mentoria por WhatsApp durante a semana.</p>
+      </div>
+      <div class="method-card bonus">
+        <div class="ic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Sem fidelidade</h3>
+        <p>Sem contrato de fidelidade nem multa de rescisão: quem fica, fica pelos resultados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FUNDADOR ===== -->
+<section class="teacher teacher-light" id="fundador">
   <div class="wrap">
     <div class="teacher-grid">
       <div class="teacher-visual reveal-right">
         <div class="teacher-photo">
-          <img src="/images/profile.jpg" alt="Teacher Alexandre Oliveira">
-          <div class="teacher-tag">Teacher</div>
+          <img src="/images/profile.jpg" alt="Alexandre Oliveira, fundador e professor da Hey, Teacher!™">
+          <div class="teacher-tag">Fundador</div>
           <div class="teacher-info">
             <div class="n">Alexandre Oliveira</div>
-            <div class="r">Teacher · Program Director</div>
+            <div class="r">Fundador e professor</div>
           </div>
         </div>
       </div>
       <div class="reveal" style="transition-delay:.1s">
-        <h2>A experiência e o método próprio.</h2>
+        <h2>Quem fundou a escola</h2>
         <div class="teacher-copy" style="margin-top:24px">
           <p>
-            Comecei a ensinar inglês em 2021 e, desde então, atendi mais de 100 alunos em aulas particulares e em grupos. Passei por quatro instituições de ensino de idioma diferentes, cada uma com uma abordagem, um material e uma filosofia próprios.
+            A Hey, Teacher!™ foi fundada pelo professor Alexandre Oliveira, que ensina inglês desde 2021 e já atendeu mais de 100 alunos em aulas particulares e em grupos. Antes de criar a escola, ele passou por quatro instituições de ensino de idiomas, cada uma com uma abordagem, um material e uma filosofia próprios.
           </p>
           <p>
-            Esse percurso me deu algo raro: a chance de comparar metodologias na prática, ver o que funciona e o que só atrasa o aluno. Hoje uso esse repertório para ensinar com um método próprio, adaptado ao objetivo real de cada pessoa que chega aqui. 
+            Esse percurso deu a chance de comparar metodologias na prática: ver o que funciona e o que só atrasa o aluno. Desse repertório nasceu o método da escola, que hoje orienta o trabalho de toda a equipe.
           </p>
           <p>
-            O Brasil está cheio de cursos genéricos, turmas lotadas e promessas milagrosas. Eu acredito que o caminho da fluência é outro: aulas particulares feitas exatamente para você e um professor dedicado a entender o seu nível, os seus objetivos e o seu ritmo antes de te ensinar qualquer coisa.
+            Alexandre segue em sala de aula, dando aulas e acompanhando de perto a formação dos professores e a evolução dos alunos.
           </p>
         </div>
-        <!--<div class="teacher-stats">
-          <div class="s"><div class="n">2021</div><div class="l">Ano em que comecei a ensinar</div></div>
-          <div class="s"><div class="n">100+</div><div class="l">Alunos ensinados</div></div>
-        </div> -->
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== FILOSOFIA (pull-quote) ===== -->
+<!-- ===== EQUIPE ===== -->
 <section class="problem">
   <div class="wrap">
     <div class="section-head center reveal">
-      <h2>O aprendizado não precisa ser complicado.</h2>
-    </div>
-    <div style="max-width:820px;margin:0 auto" class="reveal">
-      <div class="pull-quote">
-        <p class="serif">
-          Todo mundo pode aprender. E o aprendizado não precisa ser complicado. Minha missão é transformar o conteúdo aparentemente difícil em algo simples e aplicável.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== POR QUE HEY, TEACHER ===== -->
-<section class="cert">
-  <div class="wrap">
-    <div class="section-head center reveal">
-      <h2>Por que Hey, Teacher!™</h2>
+      <h2>Nossa equipe de professores</h2>
     </div>
     <div class="prose reveal">
       <p>
-        A Hey, Teacher!™ (ou simplesmente Hey Teacher) nasceu de uma inconformidade: a maioria das pessoas que tenta aprender inglês no Brasil acaba presa em métodos genéricos, turmas lotadas e aulas que não respeitam o objetivo real do aluno. Você quer destravar para uma entrevista de emprego? Para viajar? Para conversar com um time internacional? O caminho é diferente em cada caso, e isso precisa ser refletido na aula.
+        As aulas da Hey, Teacher!™ são dadas por uma equipe de professores selecionados pela escola e preparados no nosso método. Cada professor passa pelo mesmo treinamento e segue o mesmo padrão: aula particular, conversação desde o primeiro encontro e um plano adaptado ao objetivo do aluno.
       </p>
       <p>
-        Aqui, cada aluno tem um plano sob medida. <strong>Conversação real, sem decoreba</strong>, com material exclusivo, mentoria ilimitada por WhatsApp e um professor dedicado a entender você antes de te ensinar qualquer coisa.
+        Na aula diagnóstica gratuita, entendemos o seu nível e o que você quer conquistar com o inglês, e indicamos o professor e o plano mais adequados para você.
       </p>
-      <p>
-        Uma escola sem turmas cheias, sem promessas milagrosas e sem enrolação. Sem método genérico, pois sei que o caminho para a fluência é diferente para cada pessoa. E sem contrato de fidelidade: quem fica, fica pelos resultados, não por medo de uma multa.
-      </p>
+    </div>
+    <div style="max-width:820px;margin:48px auto 0" class="reveal">
+      <div class="pull-quote">
+        <p class="serif">
+          Todo mundo pode aprender. E o aprendizado não precisa ser complicado. Nossa missão é transformar o conteúdo aparentemente difícil em algo simples e aplicável.
+        </p>
+      </div>
     </div>
   </div>
 </section>
@@ -130,7 +196,7 @@
   <div class="wrap">
     <div class="reveal" style="max-width:820px;margin:0 auto">
       <h2>Vamos conversar?</h2>
-      <p>Agende uma aula diagnóstica gratuita. Eu entendo o seu nível, escuto seus objetivos, e te mostro o caminho. Sem compromisso algum.</p>
+      <p>Agende uma aula diagnóstica gratuita. Entendemos o seu nível, escutamos seus objetivos e mostramos o caminho. Sem compromisso algum.</p>
       <div class="final-cta">
         <a href="/contato/#agendar" class="btn btn-primary">Agendar aula diagnóstica →</a>
       </div>
