@@ -110,7 +110,7 @@
     // Nome
     const nomeEl = form.querySelector('#f-nome');
     if (!nomeEl.value.trim()) {
-      showError('nome', 'Como posso te chamar?', nomeEl);
+      showError('nome', 'Como podemos te chamar?', nomeEl);
       firstInvalid = firstInvalid || nomeEl;
     } else {
       clearError('nome', nomeEl);
@@ -159,7 +159,7 @@
     if (!lgpdEl.checked) {
       showError(
         'consent_lgpd',
-        'Preciso da sua autorização pra entrar em contato.',
+        'Precisamos da sua autorização pra entrar em contato.',
         lgpdEl
       );
       firstInvalid = firstInvalid || lgpdEl;
